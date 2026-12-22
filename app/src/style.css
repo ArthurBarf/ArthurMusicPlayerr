@@ -1,0 +1,91 @@
+html,
+body,
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+:root {
+    --gold: #ddb113;
+
+    --dark: #121212;
+    --snow: #e9e9e6;
+
+    --tree: #096309;
+    --cherry: #730707;
+
+  /*very useless button colors*/
+    --click: #eaec55;
+    --dnd: #ca1717;
+    --squeak: #646464;
+}
+
+.winter {
+    --primary: var(--snow);
+}
+
+.casual {
+    --primary: var(--dark);
+}
+
+body {
+  background-color: --snow;
+  background-color: var(--primary);
+}
+
+.firTick {
+    --dairy: var(--click);
+    color:#0c0c0c;
+    margin-right: 50%;
+}
+
+.secTick {
+    --dairy: var(--dnd);
+      color: #dbdae0;
+      margin-right: 0%;
+}
+
+.thirTick {
+    --dairy: var(--squeak);
+      color: #dbdae0;
+      margin-left: 50%;
+}
+
+.swapperMode {
+  background-color: var(--dairy);
+}
+
+.twoButs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-items: center;
+  margin-right: 88%;
+}
+
+.swapper {
+  size: fit-content;
+  font-size: 3rem;
+  color: #dbdae0;
+  background-color: #111111;
+  margin: 0.5rem;
+  padding: 1rem;
+}
+
+.coloredBox {
+  background-color: #0c0c0c;
+  width: 16rem;
+  height: 4.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swapperMode {
+  size: fit-content;
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 0.679rem;
+}
